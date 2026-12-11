@@ -1,6 +1,6 @@
 # Sendblue
 
-Send customer messages, read replies, and check delivery from your Sendblue workspace in Claude, Grok Bot, and Cursor.
+Send and receive **iMessage, RCS, and SMS text messages**, read replies, and check delivery from your Sendblue workspace in Claude, Grok Bot, and Cursor.
 
 The plugin connects to Sendblue's hosted MCP server using Streamable HTTP and OAuth. Sign in with your Sendblue account, choose the workspace, and grant the permissions you want to use.
 
